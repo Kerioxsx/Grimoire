@@ -1,0 +1,22 @@
+/* Arcane Purple: the first Grimoire theme. Other themes override these variables. */
+:root, [data-theme="arcane-purple"] {
+  --bg: #1a1030;
+  --bg-raised: #251848;
+  --ink: #efe8ff;
+  --ink-dim: #a99bd0;
+  --accent: #b388ff;
+  --accent-glow: rgba(179, 136, 255, 0.45);
+  --gold: #f2c96b;
+  --radius: 14px;
+  --speed: 0.25s; /* everyday animations stay under half a second */
+}
+@media (prefers-reduced-motion: reduce) { :root { --speed: 0s; } }
+[data-reduce-motion="true"] { --speed: 0s; }
+
+* { box-sizing: border-box; }
+html, body, #app { height: 100%; margin: 0; }
+body {
+  background: radial-gradient(circle at 50% 0%, var(--bg-raised), var(--bg) 70%);
+  color: var(--ink);
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
