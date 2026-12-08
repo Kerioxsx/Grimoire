@@ -1,22 +1,37 @@
 /* Arcane Purple: the first Grimoire theme. Other themes override these variables. */
 :root, [data-theme="arcane-purple"] {
-  --bg: #1a1030;
-  --bg-raised: #251848;
-  --ink: #efe8ff;
-  --ink-dim: #a99bd0;
-  --accent: #b388ff;
-  --accent-glow: rgba(179, 136, 255, 0.45);
-  --gold: #f2c96b;
-  --radius: 14px;
+  --bg-deep: #0b0618;
+  --bg: #140b2b;
+  --bg-raised: #22134a;
+  --ink: #f1eaff;
+  --ink-dim: #a597cf;
+  --accent: #b78bff;
+  --accent-strong: #8f5cff;
+  --accent-glow: rgba(167, 120, 255, 0.55);
+  --gold: #f4cf73;
+  --gold-deep: #c9952e;
+  --parchment: #f3e6c8;
+  --parchment-shade: #d9c49a;
+  --radius: 16px;
   --speed: 0.25s; /* everyday animations stay under half a second */
+  --font-display: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  --font-body: "Segoe UI", system-ui, sans-serif;
 }
-@media (prefers-reduced-motion: reduce) { :root { --speed: 0s; } }
 [data-reduce-motion="true"] { --speed: 0s; }
+[data-reduce-motion="true"] *, [data-reduce-motion="true"] *::before, [data-reduce-motion="true"] *::after {
+  animation-duration: 0s !important;
+  animation-delay: 0s !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0s !important;
+}
 
 * { box-sizing: border-box; }
-html, body, #app { height: 100%; margin: 0; }
+html, body, #app { height: 100%; margin: 0; overflow: hidden; }
 body {
-  background: radial-gradient(circle at 50% 0%, var(--bg-raised), var(--bg) 70%);
+  background: var(--bg-deep);
   color: var(--ink);
-  font-family: "Segoe UI", system-ui, sans-serif;
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
 }
+button { font: inherit; color: inherit; }
